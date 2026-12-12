@@ -1,1 +1,1 @@
-Traditonal Chinese literatures or novels are sometiems too long for the comprehensions of juniors.  Simplified versions in both Chinese and English, together with discussiuons in certain aspects, may suit a wider audience for readability
+Traditonal Chinese literatures or novels are sometiems too long for the comprehensions of juniors.  The help of AI produces the simplified versions in both Chinese and English, together with discussiuons in certain aspects, which may suit a wider audience for readability
